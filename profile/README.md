@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/assets/banner-dark.svg">
-    <img alt="validit: verificação de identidade, com decisão e motivo." src="profile/assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/validit-io/.github/main/profile/assets/banner-dark.svg">
+    <img alt="validit: verificação de identidade, com decisão e motivo." src="https://raw.githubusercontent.com/validit-io/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
