@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/validit-io/.github/main/profile/assets/banner-dark.svg">
-    <img alt="validit: verificação de identidade, com decisão e motivo." src="https://raw.githubusercontent.com/validit-io/.github/main/profile/assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/assets/banner-dark.svg">
+    <img alt="validit: verificação de identidade, com decisão e motivo." src="profile/assets/banner-light.svg" width="100%">
   </picture>
 </p>
 
@@ -20,7 +20,7 @@ A **validit** é uma plataforma brasileira de verificação de identidade (KYC):
 | [`validit-node`](https://github.com/validit-io/validit-node) | SDK Node da API | Em preparação |
 | [`exemplos`](https://github.com/validit-io/exemplos) | Exemplos de integração: criar verificação e conferir webhooks (cURL, Node, Python e Go) | Disponível |
 
-A plataforma em si é proprietária e não está neste espaço.
+A plataforma em si é proprietária e não está neste espaço. Todo o conteúdo é de titularidade de [Cadu Bezerra](https://github.com/ocadubezerra), criador e mantenedor da validit.
 
 ## Segurança
 
@@ -30,4 +30,4 @@ Achou uma falha? Escreva para **admin@validit.io** com o assunto "Segurança" e 
 
 Os repositórios públicos são de **código disponível, não aberto**: dá para ler e usar para integrar à validit, mas não para modificar, redistribuir, vender ou criar serviço concorrente. O nome e a marca validit não são licenciados.
 
-<sub>© 2026 validit. Todos os direitos reservados.</sub>
+<sub>© 2026 Cadu Bezerra ([@ocadubezerra](https://github.com/ocadubezerra)). Todos os direitos reservados.</sub>
