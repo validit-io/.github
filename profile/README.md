@@ -24,7 +24,7 @@ A plataforma em si é proprietária e não está neste espaço. Todo o conteúdo
 
 ## Segurança
 
-Achou uma falha? Escreva para **admin@validit.io** com o assunto "Segurança" e leia a [política](https://github.com/validit-io/.github/blob/main/SECURITY.md). Não abra issue pública com detalhes.
+Achou uma falha? Escreva para **seguranca@validit.io** e leia a [política](https://github.com/validit-io/.github/blob/main/SECURITY.md). Não abra issue pública com detalhes.
 
 ## Licença
 
