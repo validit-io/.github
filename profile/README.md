@@ -5,12 +5,22 @@
   </picture>
 </p>
 
+# validit: API de verificação de identidade e KYC
+
 A **validit** é uma plataforma brasileira de verificação de identidade (KYC): documento, selfie com prova de vida, CPF, CNPJ e listas de PEP e sanções, com API, console e revisão humana.
 
 [Site](https://validit.io) · [Documentação](https://validit.io/docs/) · [Preços](https://validit.io/precos/) · [Segurança](https://validit.io/seguranca/) · [Status](https://validit.io/status/) · [Fale conosco](https://validit.io/contato/)
 
 > [!NOTE]
 > A API v1 está em **prévia fechada**. O sandbox é grátis e o acesso é liberado pelo time.
+
+## Comece a integrar
+
+1. Consulte a [documentação da API](https://validit.io/docs/) e solicite acesso ao sandbox em [fale conosco](https://validit.io/contato/).
+2. Escolha o [SDK para Go](https://github.com/validit-io/validit-go) ou os [exemplos de integração](https://github.com/validit-io/exemplos), com cURL, Node.js, Python e Go.
+3. Confira a [assinatura dos webhooks](https://validit.io/docs/#wh-assinatura) e mantenha chaves e segredos apenas no servidor.
+
+O SDK para Node.js está em preparação e ainda não publica código nem pacote. O SDK Go está disponível, mas ainda não tem versão marcada.
 
 ## Repositórios públicos
 
